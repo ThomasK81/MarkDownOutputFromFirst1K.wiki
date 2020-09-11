@@ -2,7 +2,7 @@ This article attempts to be a step-by-step guide of how you turn TEI CTS XML fil
 
 ## Recommended Prerequisites
 
-1. A good text editor (e.g. https://code.visualstudio.com)
+1. A good text editor (e.g. https://code.visualstudio.com). You can use the command line / terminal for pandoc which I personally prefer.
 2. Pandoc (https://pandoc.org)
 3. Not all fonts deal nicely with Greek characters. I recommend [Noto Serif](https://fonts.google.com/specimen/Noto+Serif?query=Noto). If you want to use a different font, please modify the pandoc command at the end of this guideline accordingly.
 
@@ -36,7 +36,10 @@ header-includes: |
 	\fancyfoot[LE,RO]{\thepage}
 ```
 3. If you use the `cover.tex` feel free to edit that too.
-4. For ease of use, I have added the pandoc plugin to my instance of VS-Code (the new better maintained one here: https://github.com/ChrisChinchilla/vscode-pandoc ; it is available for free via the VS Code marketplace), I recommend that you do that too; go to pandoc settings in VS Code (once you click on preferences>settings just search for pandoc; add `--table-of-contents --toc-depth=2 --pdf-engine=xelatex --from=markdown -V mainfont="NotoSerif" -V documentclass=report -V fontsize=12pt --include-before-body CustomLaTeX/cover.tex` to the option "PDF Opt String"; start up the "command palette" under "view"; start to type "pandoc" and execute "Pandoc Render" with the "PDF" option.
+4. You can either add the pandoc plugin to your instance of VS Code (the new better maintained one here: https://github.com/ChrisChinchilla/vscode-pandoc ; it is available for free via the VS Code marketplace) or use the command line. If you want to use VS Code (in any case you need to have pandoc installed):
+    - go to pandoc settings in VS Code (once you click on preferences>settings just search for pandoc; 
+    - add `--table-of-contents --toc-depth=2 --pdf-engine=xelatex --from=markdown -V mainfont="NotoSerif" -V documentclass=report -V fontsize=12pt --include-before-body CustomLaTeX/cover.tex` to the option "PDF Opt String";
+    - start up the "command palette" under "view"; start to type "pandoc" and execute "Pandoc Render" with the "PDF" option.
 5. If you do not want to use VS-Code and you are familiar with pandoc you can use it via terminal/command line with the following flags: `--table-of-contents --toc-depth=2 --pdf-engine=xelatex --from=markdown -V mainfont="NotoSerif" -V documentclass=report -V fontsize=12pt --include-before-body CustomLaTeX/cover.tex`.
 6. Enjoy your PDF!
 
