@@ -1,5 +1,11 @@
 This article attempts to be a step-by-step guide of how you turn TEI CTS XML files into PDF for in-classroom use or personal reading enjoyment. While I try to be as detailed as possible, some familiarity with the terminal/command line of your operating system is advantageous! This is also just one of many ways of how you can achieve the transformation. I hope that this guide also inspires instructors to use OGL and Perseus texts to create course readings for their class.
 
+## From Where-To-Where Summary (AKA "Why am I reading this?")
+
+1. This was the XML file downloaded from PerseusDL: https://raw.githubusercontent.com/ThomasK81/MarkDownOutputFromFirst1K/master/PDFExampleFromGuide/tlg0003.tlg001.perseus-grc2.xml
+2. We then used TEItoCEX to create this MarkDown file: https://raw.githubusercontent.com/ThomasK81/MarkDownOutputFromFirst1K/master/PDFExampleFromGuide/tlg0003.tlg001.perseus-grc2.md
+3. We then used the MarkDown file and pandoc to **create this PDF file**: https://github.com/ThomasK81/MarkDownOutputFromFirst1K/blob/master/PDFExampleFromGuide/tlg0003.tlg001.perseus-grc2.pdf
+
 ## Recommended Prerequisites
 
 1. A good text editor (e.g. https://code.visualstudio.com). You can use the command line / terminal for pandoc which I personally prefer.
@@ -44,12 +50,6 @@ header-includes: |
 6. An easier example without a cover page:
 `pandoc /TEITOCEX_OUTPUT/tlg0003.tlg001.perseus-grc2.md --pdf-engine=xelatex -o out.pdf --table-of-contents --toc-depth=2 --pdf-engine=xelatex --from=markdown -V mainfont="NotoSerif" -V documentclass=report -V fontsize=12pt` 
 7. Enjoy your PDF!
-
-## From Where-To-Where Summary
-
-1. This was the XML file downloaded from PerseusDL: https://raw.githubusercontent.com/ThomasK81/MarkDownOutputFromFirst1K/master/PDFExampleFromGuide/tlg0003.tlg001.perseus-grc2.xml
-2. We then used TEItoCEX to create this MarkDown file: https://raw.githubusercontent.com/ThomasK81/MarkDownOutputFromFirst1K/master/PDFExampleFromGuide/tlg0003.tlg001.perseus-grc2.md
-3. We then used the MarDown file and pandoc to create this PDF file: https://github.com/ThomasK81/MarkDownOutputFromFirst1K/blob/master/PDFExampleFromGuide/tlg0003.tlg001.perseus-grc2.pdf
 
 
 **All of this are just recommendations. Feel free to modify to your hearts content.**
