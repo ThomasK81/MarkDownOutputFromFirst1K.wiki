@@ -41,7 +41,9 @@ header-includes: |
     - add `--table-of-contents --toc-depth=2 --pdf-engine=xelatex --from=markdown -V mainfont="NotoSerif" -V documentclass=report -V fontsize=12pt --include-before-body CustomLaTeX/cover.tex` to the option "PDF Opt String";
     - start up the "command palette" under "view"; start to type "pandoc" and execute "Pandoc Render" with the "PDF" option.
 5. If you do not want to use VS-Code and you are familiar with pandoc you can use it via terminal/command line with the following flags: `--table-of-contents --toc-depth=2 --pdf-engine=xelatex --from=markdown -V mainfont="NotoSerif" -V documentclass=report -V fontsize=12pt --include-before-body CustomLaTeX/cover.tex`.
-6. Enjoy your PDF!
+6. An easier example without a cover page:
+`pandoc /TEITOCEX_OUTPUT/tlg0003.tlg001.perseus-grc2.md --pdf-engine=xelatex -o out.pdf --table-of-contents --toc-depth=2 --pdf-engine=xelatex --from=markdown -V mainfont="NotoSerif" -V documentclass=report -V fontsize=12pt` 
+7. Enjoy your PDF!
 
 ## From Where-To-Where Summary
 
