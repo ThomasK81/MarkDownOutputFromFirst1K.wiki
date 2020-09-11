@@ -4,6 +4,7 @@ This article attempts to be a step-by-step guide of how you turn TEI CTS XML fil
 
 1. A good text editor (e.g. https://code.visualstudio.com)
 2. Pandoc (https://pandoc.org)
+3. Not all fonts deal nicely with Greek characters. I recommend [Noto Serif](https://fonts.google.com/specimen/Noto+Serif?query=Noto). If you want to use a different font, please modify the pandoc command at the end of this guideline accordingly.
 
 ## Step 1: Preparing the files and folders
 
