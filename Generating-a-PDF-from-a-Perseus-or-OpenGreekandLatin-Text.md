@@ -10,7 +10,7 @@ This article attempts to be a step-by-step guide of how you turn TEI CTS XML fil
 1. Locate the XML file(s) that are of interest in one of the many Perseus / OGL repos (e.g. https://github.com/PerseusDL/canonical-greekLit or https://github.com/OpenGreekAndLatin/First1KGreek).
 2. Download the files (you can also clone whole repos if you are familiar with git).
 3. Save them in a working folder in a subfolder (e.g. `\downloadedXMLfiles\data\`).
-4. Create a subfolder `CustomLaTeX` and place a file called `cover.tex` and a file called `cover.png` into it (feel free to use the one from this repository; this is just an example to show how you can modify the look of the PDF).
+4. Create a subfolder `CustomLaTeX` and place a file called `cover.tex` and a file called `cover.png` into it (feel free to use the one from this repository (https://github.com/ThomasK81/MarkDownOutputFromFirst1K/tree/master/PDFExampleFromGuide/CustomLateX); this is just an example to show how you can modify the look of the PDF).
 5. Download the latest release (`binary.zip`) from https://github.com/ThomasK81/TEItoCEX/releases and put the app that corresponds to your operating system in the parent folder.
 
 ## Step 2: Producing MarkDown file(s)
