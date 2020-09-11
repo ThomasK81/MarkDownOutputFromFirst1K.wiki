@@ -2,9 +2,9 @@ This article attempts to be a step-by-step guide of how you turn TEI CTS XML fil
 
 ## From Where-To-Where Summary (AKA "Why am I reading this?")
 
-1. This was the XML file downloaded from PerseusDL: https://raw.githubusercontent.com/ThomasK81/MarkDownOutputFromFirst1K/master/PDFExampleFromGuide/tlg0003.tlg001.perseus-grc2.xml
-2. We then used TEItoCEX to create this MarkDown file: https://raw.githubusercontent.com/ThomasK81/MarkDownOutputFromFirst1K/master/PDFExampleFromGuide/tlg0003.tlg001.perseus-grc2.md
-3. We then used the MarkDown file and pandoc to **create this PDF file**: https://github.com/ThomasK81/MarkDownOutputFromFirst1K/blob/master/PDFExampleFromGuide/tlg0003.tlg001.perseus-grc2.pdf
+1. This is the XML file downloaded from PerseusDL: https://raw.githubusercontent.com/ThomasK81/MarkDownOutputFromFirst1K/master/PDFExampleFromGuide/tlg0003.tlg001.perseus-grc2.xml
+2. We will use TEItoCEX to create this MarkDown file: https://raw.githubusercontent.com/ThomasK81/MarkDownOutputFromFirst1K/master/PDFExampleFromGuide/tlg0003.tlg001.perseus-grc2.md
+3. We then will use the created MarkDown file and pandoc to **create this PDF file**: https://github.com/ThomasK81/MarkDownOutputFromFirst1K/blob/master/PDFExampleFromGuide/tlg0003.tlg001.perseus-grc2.pdf
 
 ## Recommended Prerequisites
 
